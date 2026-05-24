@@ -1,0 +1,1 @@
+var SECRET = "wren_default2"
